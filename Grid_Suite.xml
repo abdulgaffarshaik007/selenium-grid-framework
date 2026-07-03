@@ -1,0 +1,17 @@
+<suite name="Grid Test Suite" parallel="tests">
+
+	<test name="Admin Login TestCase on Chrome">
+	<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="testcases.AdminLoginTest"></class>
+		</classes>	
+	</test>
+	
+	<test name="Admin Login TestCase on Firefox">
+	<parameter name="browser" value="firefox"></parameter>
+		<classes>
+			<class name="testcases.AdminLoginTest"></class>
+		</classes>	
+	</test>
+
+</suite>
